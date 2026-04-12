@@ -23,6 +23,7 @@ int main()
         printf("Strings are equal\n");
     else
         printf("Strings are not equal\n");
+    printf("\n        25331AO5H0");
 
     return 0;
 }
